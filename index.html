@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800&family=Manrope:wght@200;300;400;500;600;700;800&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#4A2B66",
+                        "on-primary": "#ffffff",
+                        "background": "#ffffff",
+                        "surface": "#ffffff",
+                        "on-surface": "#1e1a1f",
+                        "on-surface-variant": "#4b444f",
+                        "outline-variant": "#cec3d0",
+                        "primary-container": "#4d3261",
+                        "on-primary-container": "#bd9cd3",
+                        "surface-container-low": "#f9f2f6",
+                        "surface-container-high": "#e8e8e9",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#7c747e",
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "sm": "2px",
+                        "lg": "4px",
+                        "xl": "8px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"],
+                        "work": ["Work Sans", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .nav-link { font-family: 'Manrope'; font-size: 11px; font-weight: 500; color: #1e1a1f; transition: opacity 0.2s; }
+        .nav-link:hover { opacity: 0.7; }
+        .header-link-purple { font-family: 'Manrope'; font-size: 11px; color: #4A2B66; font-weight: 600; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-white text-on-surface font-body selection:bg-primary-container selection:text-white">
+
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="flex flex-col items-center">
+                    <span class="material-symbols-outlined text-4xl text-gray-700">home_work</span>
+                    <span class="text-[8px] font-bold text-gray-700 tracking-tighter uppercase">Land Interiors</span>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center space-x-10 ml-20">
+                <a class="nav-link" href="#">About</a>
+                <a class="nav-link" href="#">Projects</a>
+                <a class="nav-link" href="#">Studio</a>
+                <a class="nav-link" href="#">Blog</a>
+                <a class="nav-link" href="#">Contact</a>
+            </div>
+            <div class="flex items-center space-x-12">
+                <a class="header-link-purple" href="#">Join as Design Expert</a>
+                <a class="header-link-purple" href="#">Partner with LAND Interiors</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="max-w-7xl mx-auto px-6 py-12 md:py-20 flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-[62%]">
+                <div class="relative overflow-hidden shadow-sm">
+                    <img alt="Modern living room" class="w-full h-auto object-cover aspect-[16/10]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfAgEW7tV-9VVt4OsLSl7yTuZZOvK7vY4DTpW5HL9FnnEuKvozap52JJ75ntd5VoDhi1pf7CXHn34NjpZe0ZMw0rdLhqW78pw_Bln53XDZlfyZ2M7WX17EjSkgObxgnmhhkfCU2elXvasK82WBfvLA1qaJxzC4kXP8EZ3D2G3XuesHf89Z4fKUzsx2RR3qPmfnI0xpTe5fWZlt4d8IddJUL--txYgxvUnGTSl303dLDZIVGYs3YIV61-xogqeeQxkvPg5az7aBbCI"/>
+                </div>
+            </div>
+            <div class="w-full md:w-[38%] text-center md:text-left">
+                <h1 class="font-headline text-2xl md:text-3xl text-[#1e1a1f] font-medium leading-tight mb-4">Get personalised home interiors</h1>
+                <div class="font-headline text-3xl md:text-4xl text-[#1e1a1f] font-bold mb-10">in just 50 days</div>
+                <button class="bg-primary text-white px-10 py-4 font-label text-xs tracking-wider font-bold uppercase hover:bg-opacity-95 transition-all">
+                    SPEAK WITH A ONLINE CONSULTANT
+                </button>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-20">
+                    <h2 class="font-headline text-2xl text-[#1e1a1f] font-bold">Why LAND Interiors</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-4 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="mb-6 text-primary"><span class="material-symbols-outlined text-6xl">calendar_month</span></div>
+                        <p class="font-body text-xs font-semibold text-gray-700 leading-tight">50 days or we <br/> pay you rent</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="mb-6 text-primary"><span class="material-symbols-outlined text-6xl">home</span></div>
+                        <p class="font-body text-xs font-semibold text-gray-700 leading-tight">1500+ happy <br/> customers</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="mb-6 text-primary"><span class="material-symbols-outlined text-6xl">assignment_ind</span></div>
+                        <p class="font-body text-xs font-semibold text-gray-700 leading-tight">300+ design <br/> experts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="relative min-h-[700px] overflow-hidden flex items-center">
+            <div class="absolute inset-0">
+                <img alt="Modern interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxJnGzu9xtf7mMuRc09VzJupcY6oTfHj8J71rVBwz_mdVw_pC1o6I3lPd0HVU8TQLahgMgwaZVUK1L5qQfRhBnr8r4kS_5z5h1kqK27Mxqjl00GZuJ-zkq8qgpUHiO6L5CU4vj75fKNcNgOkL5OcHQiJ7Vv4hgGFZJ76RaWsONBk6XP4sUgc0jRmHoyYy08CTBrNak373i0E30seMx2he3YyF-I_eKZQyS1y0hJ_OjYuJIg0dX4xxYIC6k87fp_JMYrCppeqKXeB4"/>
+            </div>
+            <div class="relative z-10 w-full max-w-7xl mx-auto px-6 py-20">
+                <div class="bg-white/80 backdrop-blur-sm p-12 md:p-16 w-full max-w-xl border-t-2 border-white shadow-lg">
+                    <div class="mb-14">
+                        <h2 class="font-headline text-2xl text-primary font-medium">Make your dream interior in</h2>
+                        <h2 class="font-headline text-4xl text-primary font-bold mt-2">3 easy steps</h2>
+                    </div>
+                    <div class="space-y-12">
+                        <div>
+                            <h4 class="font-headline text-xl font-bold text-primary mb-2">Explore</h4>
+                            <p class="font-body text-xs text-gray-700 max-w-xs leading-relaxed">Explore more than just modular design ideas with our experts.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-headline text-xl font-bold text-primary mb-2">Design</h4>
+                            <p class="font-body text-xs text-gray-700 max-w-xs leading-relaxed">Complete the designs with painting, flooring and other decor solutions</p>
+                        </div>
+                        <div>
+                            <h4 class="font-headline text-xl font-bold text-primary mb-2">Move-in</h4>
+                            <p class="font-body text-xs text-gray-700 max-w-xs leading-relaxed">Move in with ease, with our hassle-free civil work and installation services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-8 max-w-7xl mx-auto">
+            <div class="mb-12"><h1 class="text-3xl font-extrabold tracking-tight text-primary font-headline">Blogs</h1></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <article class="group cursor-pointer">
+                    <div class="aspect-square overflow-hidden rounded-xl mb-4 bg-gray-100"><img class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf8gbMRsjlY1f8mc89urmoc4oXU5QWolcXybtVemItCDHfDjlTo4E8_fQZj6bZ0t9nttXGcleP29P76UB3EYdr5m37Y1v50meSbckit_G64AyIyb-YbRDEiveKBe_dXg1zjDXbhW64ZUl7lKH8CRwv6-qVA0m3xUuZwjJ-hilTvMwO1UnYT2_kPi8SII90QAVrdDw4dtBoeuMVtzJuINzilm_vOanK45wwP7YwSC3x0fDRVJOhcipcRFlHjyvM_vt_B9K1aiPzlAs"/></div>
+                    <h3 class="text-lg font-bold font-headline">Modern Interior</h3>
+                    <p class="text-on-surface-variant text-[13px] line-clamp-3">Refining space through intentional minimalism and architectural precision.</p>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="aspect-square overflow-hidden rounded-xl mb-4 bg-gray-100"><img class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoxIyL7P9buRfadwdd843s8_zYSyhQ6k9xndE_DfH0eLJ0xHZTbWK-TB1sfipR1tkXMO1Ge_qZSQkPvPftHsolwSPKIG22zQN6UPiVClElp_N2NtlDqm0SE9XOiZAfweo_kCz-hd-USfd4unvHXCr67d05lpY0dfvaxouTaEymQRJ0qZ0Win1nvG3cj_gWWrZWs1B82Rmdekad4owzHXaOg9gmVgVRuTMpWis4DQeylzLg5rmRZnfd2Cli5SH-n_dhZk-SIPpv-9c"/></div>
+                    <h3 class="text-lg font-bold font-headline">Exterior Project</h3>
+                    <p class="text-on-surface-variant text-[13px] line-clamp-3">Discover the intersection of landscape architecture and modern living.</p>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="aspect-square overflow-hidden rounded-xl mb-4 bg-gray-100"><img class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFThVS0ryI27JAhaUmaZJl8sWBTffJXxLD256VAWcwXId5nnEBkb-caLDrhYnUrKrURw8YX9cw7Yo6uezo4u_poxRSkVXFJdC8uebsW47h0-bjtHxIsFtkzeuOC_x-tLp-eYXKnKtyk6_OYf5DFOrvZVoHs9B2PIBZS5tivO79l3wz7323LP50z77G6nQIdT6-DW1SQizHFOQLllFKRe04o5-g3_9GZbjLtVJrse6MFNJPVoXPaRZO9If5zMEaA8bvQLsG_Cu4p5U"/></div>
+                    <h3 class="text-lg font-bold font-headline">Grey Beauty</h3>
+                    <p class="text-on-surface-variant text-[13px] line-clamp-3">A study in monochromatic elegance and texture-driven design.</p>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="aspect-square overflow-hidden rounded-xl mb-4 bg-gray-100"><img class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAKptgPVAdB8jcdGbq2N17FJS0dNyuhMUmb6WK2Xkmu_6FSnkDOa4l15F9CYfEwveVO2DArvpjPsI6sKeDWH1S__ziNdRbhFd8sU7vObc429zzoNhAXEZ2Em9bHOEEX3l0LQ_dJ-tHrJnxEOP3HpCmrQy5qClpV6H8dngYHJSA3UfKF5rq0CQdP_7Cg1HX0Hk3tkOyzDKizbsCmDhO30dx9Kr7DOOiJZe43gUK0OgLJZSwc0iZTIoErvk-iy6kPxBLmU95KzQZwlw"/></div>
+                    <h3 class="text-lg font-bold font-headline">Plantation Interior</h3>
+                    <p class="text-on-surface-variant text-[13px] line-clamp-3">Bringing the outdoors in with sustainable materials and organic forms.</p>
+                </article>
+            </div>
+            <div class="flex justify-center">
+                <button class="bg-[#4a3061] text-white font-headline font-bold px-16 py-4 rounded-sm hover:opacity-90 transition-all">View all</button>
+            </div>
+        </section>
+
+        <section class="bg-surface-container-low py-24">
+            <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative aspect-square overflow-hidden rounded-xl bg-gray-200">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBceoGKi2o5aNZwMIXtYosIr1idqz9B31xSv3gcP0-gf2QgTAJ8sNMDGRf0Nlx0ZaYYt_3NwsWYR6FZk1TvVco50bXUBzrtCE8r-4cG-Kr6ytgBGY139yVUok5Ii2Lh1qpbCgkIajjhSmv7O_8I9Sxo8Q2wVaRXwjiGvUmqUROckJrnFLNH8mDV-YPAulIReS3vXrPGintYNdr_TN847H-7U1dTRAsqyjSqGP02DNRgPMByRe5R_hal4AnXzsci-ekoTvqx27BiZv8"/>
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <span class="text-xs uppercase text-outline">Featured Collection</span>
+                        <h2 class="text-5xl font-bold text-primary font-headline">Our Projects</h2>
+                    </div>
+                    <p class="text-on-surface-variant text-lg">Every space tells a story. Our curation process focuses on the intersection of functional architecture and emotional resonance.</p>
+                    <button class="bg-primary-container text-white px-10 py-4 rounded-lg uppercase text-sm font-bold">View all</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 bg-white text-center">
+            <h3 class="text-3xl font-bold text-gray-400 mb-16">Our Happy Customers</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 px-8 max-w-7xl mx-auto">
+                <img class="rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB73zDxI3bjm-YGsxdZzu5DxodbFakleWer0UB5lkPYrYKVWHvowaS00iJ-G7yInDQ32jaHtCsS-9nISrjWGqH9ZOgoKI585GACQpKhcnl_c-vtlpQ4gCZkJrH_iDHCp5ZsnMP192VGkQX6kyZoF7jjfRq2ZIH3HZGKnW9CgiLKatZr1VfwLjruZUo6Br54a6VdGrsBWn1r648efidOp87cAfIyvg_VEYA-RcmTgMhlm8QSG-qXCbsB2vpTfLNO7km1tY8e68IZLNk"/>
+                <img class="rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSUDyyTwp_29rDfTsem9CaQBzRLvprQ-g912_7McumIS6tIY1Vxxl1JmGeaYVI48HBKWvW_AXAcIZ-RbpzZr2qrmztCRJrafKgWJ68fqle68WgWGgYJ68er16T83nkqPeemQbQZBTHcQsNc9TqgxcbmMTWnZrGOzpT5rzt-jEUGgcvrO27IbXnFdeCk-suPnJNJMH9nxbsZS-gLuckqIRAN1teKD8NTzYD3ZnVyqL0hmUPUqZBf6B59KIA4FS5bzwg3NF9NtGrzac"/>
+                <img class="rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhBiZioqV3q45_-8usNms0OSaFI5GqsAoWpWNb5lX5oPxRiBCsPHVJxr5i-3LTwAseDTCS2E_xHkwfUcljcfmKXxjrW4FFwpP9JIoQKwJf5BoSCDYcmjFQGNLt77w1yXmBQbkITVb7gW9R2yjte9l4cnlxo2jreSW28HFbdNaQEJrohZebpvgY__yZy1j3MpgQ-kgRl54J3ghXm82Wij_wjzZpvMNIXg7oi1FsVQYd8QJiEG6DRS3yIld6PS-Uk63CwcZp7hLahAo"/>
+                <img class="rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbhhnL180eefa8ZHr5qgqkf0UMGWzXJ92H1RdVUwdmOYnxNNtNd3fI9O7wQvfN-qj7IXOGVeFtTDWI3YL2b5tEpdKKygautjsVLmM_86c7zbyoQPjQNi5whrgrXZlWG7xqR8eG1WXayXzyY4c3tP-zqqB8Xxh4OWA28Wco-wF1aZ8d97yMWc3Okk0ZPCQtKabW4_PqGsoe3lb8O7dmLPZHD7I9TUW0Uh9tI3qLtCUqXPR5hM6RRDS6zlquYHrTnMAZO8vGWk-YASE"/>
+            </div>
+        </section>
+
+        <section class="py-24 px-12 bg-gray-50">
+            <div class="max-w-7xl mx-auto text-center">
+                <h2 class="text-4xl font-bold text-primary font-headline mb-16 tracking-tight">What Our Clients Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-10 flex flex-col items-center shadow-sm hover:-translate-y-2 transition-transform">
+                        <img class="w-20 h-20 rounded-full mb-6 border-4 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqjNlI0tr1Z2-tNQNhRgbIFM9EB7RI64_Oqwjv5Ssh4gmS1x_j4z2laGZGxQXnr9Dz-r5QBHwhuyR9HCjqTRSHeyJ_Djf23ZCfJO2ha_ocBS7cLDYIGQJnoQgWy6pfynePOC7VkG_ZXsjxwIPqzDHfHbuvKwXtBo18VUferR7Z619tiv6VpmQSHNaHX3hCkANhcTSUC1T7UxSVtEtalUMYM9RIuAd_Vzdf5jvsXLLo52r-F4Nc4PQ5-a4WUitK4ep0O4_Ht9BFDUw"/>
+                        <h4 class="text-lg font-bold text-primary mb-4 uppercase tracking-wider">Jeo Stanlee</h4>
+                        <p class="text-on-surface-variant text-sm italic">"The level of curation and attention to space transformed our home into a sanctuary."</p>
+                    </div>
+                    <div class="bg-white p-10 flex flex-col items-center shadow-sm hover:-translate-y-2 transition-transform">
+                        <img class="w-20 h-20 rounded-full mb-6 border-4 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGMy8o6QzQtVv9YE_R3cuou_eyUOOxPS29MKILcvb5j1cmSv5ze5-JLSxoUlaDOeUJ2rI9tvBhVllzQA0yPMg5ijQU32rb4PdGpHfug424492oO3HZH1p-qmuiFZSqCY-RmIQMH5QvXyJHLRwj01wKZsfnbak3JOtm84B_lUSp1pHptLpuA-7dWIcZk8Lkni0sdkOAEUx2JI1qZXQ9FBSnAbqDT_RvA_SK9patOtsTawg0B_qOBjLVMl5Ii4qTL1WM01psXGI_CCE"/>
+                        <h4 class="text-lg font-bold text-primary mb-4 uppercase tracking-wider">Sarah Mitchell</h4>
+                        <p class="text-on-surface-variant text-sm italic">"Minimalism isn't just about removing things; it's about only keeping what truly matters."</p>
+                    </div>
+                    <div class="bg-white p-10 flex flex-col items-center shadow-sm hover:-translate-y-2 transition-transform">
+                        <img class="w-20 h-20 rounded-full mb-6 border-4 border-white shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG9tP_bTdoLHZXPsaRmejCzQV0FXxBkWh81pJ9N95OlfiX_JERh8Z1-PH_eduDiuK_RiRatotRj0B0WJBSbeGZuKJihcns8-O43VIbO5XwCRjNUf1mxuov6mRkwqy0Rp1u_QkTqV0wPaId9_Ec9i8e3kkLRc78L1BH5XsxEgycf0ldgjrzbqjkDivKFMf6CvvijitRBZdUOedUsvAozdRXw6I58-uaAQ-ZsTpkPjLSpV-EQTx-m-CTJBrithJ5mqRk_na8hd5Wx5w"/>
+                        <h4 class="text-lg font-bold text-primary mb-4 uppercase tracking-wider">Marcus Chen</h4>
+                        <p class="text-on-surface-variant text-sm italic">"Land Interiors provided the exact editorial eye I needed for my new residence."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 px-12 bg-white">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-extrabold text-center text-primary mb-16">Talk to us about your Dream Home</h2>
+                <form class="space-y-12">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                        <div class="relative">
+                            <label class="block text-[0.75rem] font-bold text-outline uppercase tracking-[0.1em] mb-2 font-label">Name</label>
+                            <input class="w-full bg-transparent border-0 border-b border-gray-300 py-4 focus:ring-0 focus:border-primary transition-all" placeholder="Enter your name" type="text"/>
+                        </div>
+                        <div class="relative">
+                            <label class="block text-[0.75rem] font-bold text-outline uppercase tracking-[0.1em] mb-2 font-label">Phone / Email</label>
+                            <input class="w-full bg-transparent border-0 border-b border-gray-300 py-4 focus:ring-0 focus:border-primary transition-all" placeholder="Enter contact info" type="text"/>
+                        </div>
+                    </div>
+                    <div class="flex justify-center pt-8">
+                        <button class="bg-primary-container text-white px-16 py-5 text-sm font-bold tracking-[0.2em] uppercase hover:bg-primary transition-all shadow-lg" type="submit">SEND</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#2b0b40] text-[#f3f3f3] pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-24">
+                <div class="col-span-1">
+                    <a class="text-3xl font-black text-white font-headline tracking-tighter mb-8 block" href="#">LAND INTERIORS</a>
+                    <p class="text-gray-400 leading-relaxed text-sm mb-8">Crafting soulful environments through architectural precision and quiet luxury.</p>
+                    <div class="flex gap-6">
+                        <span class="material-symbols-outlined cursor-pointer">social_leaderboard</span>
+                        <span class="material-symbols-outlined cursor-pointer">retweet</span>
+                        <span class="material-symbols-outlined cursor-pointer">pinboard</span>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold tracking-[0.15em] uppercase text-xs mb-8">WHAT WE DO</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li class="hover:text-white cursor-pointer uppercase tracking-widest">Interior Architecture</li>
+                        <li class="hover:text-white cursor-pointer uppercase tracking-widest">Spatial Planning</li>
+                        <li class="hover:text-white cursor-pointer uppercase tracking-widest">Furniture Curation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold tracking-[0.15em] uppercase text-xs mb-8">GET IN TOUCH</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li class="hover:text-white cursor-pointer uppercase tracking-widest">Studio Locations</li>
+                        <li class="hover:text-white cursor-pointer uppercase tracking-widest">Career Inquiry</li>
+                        <li class="hover:text-white cursor-pointer uppercase tracking-widest">Client Portal</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold tracking-[0.15em] uppercase text-xs mb-8">LOCATIONS</h5>
+                    <p class="text-gray-400 text-sm uppercase tracking-widest leading-loose">
+                        102 Arch Lane, Manhattan<br/>New York, NY 10012<br/><br/>
+                        studio@landinteriors.com
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-12 flex flex-col md:flex-row justify-between items-center gap-6">
+                <span class="text-gray-500 text-xs uppercase tracking-widest">© 2024 LAND INTERIORS. ALL RIGHTS RESERVED.</span>
+                <div class="flex gap-10">
+                    <a class="text-gray-500 hover:text-white text-xs uppercase tracking-widest" href="#">Privacy Policy</a>
+                    <a class="text-gray-500 hover:text-white text-xs uppercase tracking-widest" href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
